@@ -1,0 +1,66 @@
+@layer theme, base, components, utilities;
+
+@layer theme {
+  :root {
+    --clr-primary: hsl(31, 100%, 66%);
+    --clr-secondary: hsl(184, 100%, 22%);
+    --clr-neutral-100: hsl(0, 0%, 100%);
+    --clr-neutral-200: hsl(0, 0%, 98%);
+    --clr-neutral-300: hsl(0, 0%, 96%);
+    --clr-neutral-400: hsl(0, 0%, 93%);
+    --clr-neutral-500: hsl(0, 0%, 89%);
+    --clr-neutral-600: hsl(0, 0%, 85%);
+    --clr-neutral-700: hsl(0, 0%, 80%);
+    --clr-neutral-800: hsl(0, 0%, 75%);
+    --clr-neutral-900: hsl(0, 0%, 70%);
+    /* Style colors */
+    --clr-stone-100: hsl(30, 54%, 90%);
+    --clr-stone-150: hsl(30, 18%, 87%);
+    --clr-stone-600: hsl(30, 10%, 34%);
+    --clr-stone-900: hsl(24, 5%, 18%);
+    --clr-brown-800: hsl(14, 45%, 36%);
+    --clr-rose-800: hsl(332, 51%, 32%);
+    --clr-rose-50: hsl(330, 100%, 98%); 
+    /* font styles */
+    --ff-primary: 'Young Serif', sans-serif;
+    --ff-secondary: 'Outfit', sans-serif;
+    --font-size-16: 16px;
+    --font-weight-400: 400;
+    --font-weight-600: 600;
+    --font-weight-700: 700;
+    
+  }
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: var(--ff-secondary);
+    font-size: var(--font-size-16);
+    font-weight: var(--font-weight-400);
+    color: var(--clr-neutral-900);
+    background-color: var(--clr-stone-100);
+  }
+}
+
+@layer components {
+  .container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+  }
+
+  .recipe-card {
+    background-color: var(--clr-neutral-200);
+    border-radius: 0.5rem;
+    overflow: hidden;
+    margin: 20px 20px;
+    padding: 20px 30px;
+    justify-content: center;
+
+
+  }
+}
